@@ -1,3 +1,5 @@
 So, most of my dotnet unit testing experience has been with xUnit and FluentAssertions.  Also i've used for javascript React's built in unit testing and angular2, as well as Karma and Mocha Chai for old angular script.  So here I'll be mostly focussing on the dotnet testing as its where I'm the most comfortable and concretely experienced.  And its a lot nicer as it works really well with resharper in visual studio.
 
 You can find a good guide here for [what xUnit is](https://www.clariontech.com/blog/why-should-you-use-xunit-a-unit-testing-framework-for-.net#:~:text=Benefit%3A%20This%20feature%20allows%20to,risk%20of%20test%20method%20dependencies.) and why its different from visual studio and dotnet's regular test tools.
+
+It also works very well in conjunction with [FluentAssertions](https://fluentassertions.com/introduction)for writing really comprehensible test functionality.  Ideally making as much of your unit test plain english as possible is nice, especially since these unit tests really should be considered a form of documentation of your system.
