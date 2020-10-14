@@ -1,0 +1,3 @@
+Welcome to the Learning wiki!
+
+I'll be (hopefully) be putting content that I'm practising and learning more about in here.  Although right now I need to figure out what to add...
