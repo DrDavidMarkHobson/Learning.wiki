@@ -1,1 +1,1 @@
-Welcome to the Learning wiki!
+See the [Learning Wiki Home](https://github.com/DrDavidMarkHobson/Learning/wiki/Learning-Wiki-Home) for introduction.
